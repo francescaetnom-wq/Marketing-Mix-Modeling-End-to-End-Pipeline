@@ -59,15 +59,15 @@ mmm_project/
 ## Key Results
 
 - **Model fit**: R² = **0.91**
-- **Proxy ROI per channel** (share of average revenue explained by each channel's typical contribution):
+- **Proxy ROI per channel** (revenue per € spent, based on each channel's typical contribution):
 
-  | Channel | Proxy ROI |
+  | Channel | Proxy ROI (revenue per € spent) |
   |---|---|
-  | tv_S | 4.09% |
-  | search_S | 2.34% |
-  | facebook_S | 1.93% |
-  | print_S | 1.60% |
-  | ooh_S | 0.96% |
+  | TV | 0.041 |
+  | Search | 0.023 |
+  | Facebook | 0.019 |
+  | Print | 0.016 |
+  | Out of Home | 0.010 |
 
 - **Budget optimization**: reallocating the same total weekly budget toward higher-return channels yields a projected **+24.4% revenue uplift** with no increase in total spend.
 
